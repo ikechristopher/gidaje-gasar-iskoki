@@ -4,6 +4,14 @@
 
 > The winners are sung. The fallen are forgotten. Until someone sings for them.
 
+Explore the Project
+The complete game design visuals and illustrations in Behance.
+
+## Behance Portfolio: https://www.behance.net/gallery/259235997/GIDAJE-Gasar-Iskoki
+## Creator: Ike Christopher Ugochukwu 
+Contact: chrisgraphics25@gmail.com 
+Tel: +2348116118571
+
 ## Overview
 
 **GIDAJE: Gasar Iskoki** is a mobile-first, hero-based squad survival action game inspired by Hausa cultural traditions, mythology, storytelling, and the spirit world of the twelve Houses.
@@ -285,6 +293,13 @@ A playable prototype or full production build is not being represented as comple
 
 Game Producer | Game Concept Creator | Game Design
 
+Explore the Project
+The complete game design visuals and illustrations in Behance.
+
+## Behance Portfolio: https://www.behance.net/gallery/259235997/GIDAJE-Gasar-Iskoki
+## Creator: Ike Christopher Ugochukwu 
+Contact: chrisgraphics25@gmail.com 
+Tel: +2348116118571
 ---
 
 ## Final Vision
